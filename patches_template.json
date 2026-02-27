@@ -1,0 +1,14 @@
+{
+    "NOTE": "This file is no longer used. Patches are now distributed via GitHub Releases.",
+    "github_repo": "https://github.com/aimanmail/jinonline_client",
+    "how_to_create_a_release": [
+        "1. ZIP your changed game files (e.g., patch_v1116.zip)",
+        "2. Go to https://github.com/aimanmail/jinonline_client/releases/new",
+        "3. Tag: v1116  (or 1116)",
+        "4. Title: Update v1115 to v1116",
+        "5. Description: what changed",
+        "6. Attach the ZIP file",
+        "7. Click 'Publish release'",
+        "Players run UpdateClient.bat -> option 1 -> auto downloads & applies"
+    ]
+}
